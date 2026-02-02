@@ -1,0 +1,348 @@
+z
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premier Dental</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+
+  <header class="nav">
+    <div class="logo">PREMIER</div>
+
+    <div class="hamburger">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+
+    <nav class="nav-menu">
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#contact">Contact</a>
+      <button class="nav-btn">Book Appointment</button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-box">
+      <div class="hero-text">
+        <h1>Your Ideal Smile,<br>Our Priority</h1>
+        <p>Gentle, modern dental care designed around your comfort.</p>
+        <button>Book Appointment</button>
+      </div>
+      <div class="hero-img"></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services">
+    <h1>Comprehensive Dental Care</h1>
+    <p class="sub">For every smile and every stage of life</p>
+
+    <div class="services-wrapper draggable-slider">
+      <div class="services-track">
+        <!-- 1. General -->
+        <div class="service-card"
+          style="background-image: url('https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=600&q=80')">
+          <div class="service-overlay">
+            <h3>General Dentistry</h3>
+            <p>Routine checkups, cleanings, and preventative care to keep your smile healthy.</p>
+          </div>
+        </div>
+        <!-- 2. Cosmetic -->
+        <div class="service-card"
+          style="background-image: url('https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=600&q=80')">
+          <div class="service-overlay">
+            <h3>Cosmetic Dentistry</h3>
+            <p>Whitening, veneers, and bonding to help you achieve your dream smile.</p>
+          </div>
+        </div>
+        <!-- 3. Implants -->
+        <div class="service-card"
+          style="background-image: url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=600&q=80')">
+          <div class="service-overlay">
+            <h3>Dental Implants</h3>
+            <p>Permanent, natural-looking solutions for missing teeth restoration.</p>
+          </div>
+        </div>
+        <!-- 4. Laser -->
+        <div class="service-card"
+          style="background-image: url('https://images.unsplash.com/photo-1596495577886-d920f1fb7238?auto=format&fit=crop&w=600&q=80')">
+          <div class="service-overlay">
+            <h3>Laser Dentistry</h3>
+            <p>Minimally invasive treatments for gum health and precise procedures.</p>
+          </div>
+        </div>
+        <!-- 5. Orthodontics -->
+        <div class="service-card"
+          style="background-image: url('https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=600&q=80')">
+          <div class="service-overlay">
+            <h3>Orthodontics</h3>
+            <p>Invisalign and braces for straightening teeth at any age.</p>
+          </div>
+        </div>
+        <!-- 6. Pediatric -->
+        <div class="service-card"
+          style="background-image: url('https://images.unsplash.com/photo-1478479405421-ce83c92fb3ba?auto=format&fit=crop&w=600&q=80')">
+          <div class="service-overlay">
+            <h3>Pediatric Dentistry</h3>
+            <p>Gentle, fun, and specialized care for our littlest patients.</p>
+          </div>
+        </div>
+        <!-- 7. Periodontics -->
+        <div class="service-card"
+          style="background-image: url('https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=600&q=80')">
+          <div class="service-overlay">
+            <h3>Periodontics</h3>
+            <p>Expert care for gum disease and periodontal health.</p>
+          </div>
+        </div>
+        <!-- 8. Emergency -->
+        <div class="service-card"
+          style="background-image: url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=600&q=80')">
+          <div class="service-overlay">
+            <h3>Emergency Care</h3>
+            <p>Same-day appointments for urgent dental needs and pain relief.</p>
+          </div>
+        </div>
+        <!-- 9. Sedation -->
+        <div class="service-card"
+          style="background-image: url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=600&q=80')">
+          <div class="service-overlay">
+            <h3>Sedation Dentistry</h3>
+            <p>Relaxing options for anxious patients to ensure a stress-free visit.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="testimonials">
+    <h2>What Our Patients Say</h2>
+    <div class="testimonial-wrapper draggable-slider">
+      <div class="testimonial-track">
+        <!-- 1 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"The best dental experience I've ever had. Dr. Beydoun is incredibly gentle and the staff is so welcoming."
+          </p>
+          <h4>- Sarah Johnson</h4>
+        </div>
+        <!-- 2 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"I was nervous about my implant, but the team made me feel completely at ease. The results are amazing!"
+          </p>
+          <h4>- Michael Chen</h4>
+        </div>
+        <!-- 3 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"State-of-the-art facility and truly caring professionals. I actually look forward to my appointments now."
+          </p>
+          <h4>- Emily Davis</h4>
+        </div>
+        <!-- 4 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Incredible attention to detail. My veneers look so natural, I can't stop smiling!"</p>
+          <h4>- Jessica R.</h4>
+        </div>
+        <!-- 5 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"The entire staff is friendly and professional. They explained every step of my treatment clearly."</p>
+          <h4>- David Thompson</h4>
+        </div>
+        <!-- 6 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Zero pain during my root canal. Dr. Beydoun has magic hands. Highly recommended!"</p>
+          <h4>- Amanda Garcia</h4>
+        </div>
+        <!-- 7 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Great for kids too! My daughter loves coming here, which is a miracle."</p>
+          <h4>- Robert Wilson</h4>
+        </div>
+        <!-- 8 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Transparent pricing and vital care. I appreciate how they handle insurance for me."</p>
+          <h4>- Linda Martinez</h4>
+        </div>
+        <!-- 9 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"The clinic feels more like a spa than a dentist's office. Very relaxing atmosphere."</p>
+          <h4>- Christopher Lee</h4>
+        </div>
+        <!-- 10 -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Finally found a dentist I trust. Efficient, clean, and top-quality work every time."</p>
+          <h4>- Jennifer K.</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT BODY -->
+  <section class="contact-section" id="contact">
+    <div class="contact-box">
+      <div class="contact-split">
+        <!-- Left Column: Copy + Illustration Placeholder -->
+        <div class="contact-left">
+          <h2 class="contact-headline">Let’s Design<br>Your Perfect Smile.</h2>
+          <p class="contact-subtext">Tell us what you're looking for and we'll help you achieve the smile you deserve.
+          </p>
+
+          <!-- Illustration/Graphic Placeholder -->
+          <div class="contact-graphic">
+            <!-- SVG or simple shape to mimic the drawing in reference -->
+            <svg viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 130 C 20 130, 50 100, 100 100 C 150 100, 180 130, 180 130" stroke="#b79c82" stroke-width="2"
+                fill="none" />
+              <circle cx="100" cy="80" r="20" stroke="#b79c82" stroke-width="2" />
+              <rect x="80" y="110" width="40" height="30" stroke="#b79c82" stroke-width="2" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Right Column: Form Card -->
+        <div class="contact-right">
+          <form class="clean-form" id="contactForm">
+            <div class="form-row">
+              <div class="input-group">
+                <label>Full name*</label>
+                <input type="text" name="fullName" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="input-group">
+                <label>Email*</label>
+                <input type="email" name="email" required>
+              </div>
+              <div class="input-group">
+                <label>Phone number</label>
+                <input type="tel" name="phone">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="input-group full-width">
+                <label>Interested in*</label>
+                <!-- Hidden input to store selected service -->
+                <input type="hidden" name="service" id="serviceInput" value="">
+                <div class="pill-group">
+                  <button type="button" class="pill-btn" data-value="Checkup">Checkup</button>
+                  <button type="button" class="pill-btn" data-value="Whitening">Whitening</button>
+                  <button type="button" class="pill-btn" data-value="Implants">Implants</button>
+                  <button type="button" class="pill-btn" data-value="Veneers">Veneers</button>
+                  <button type="button" class="pill-btn" data-value="Other">Other</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="input-group full-width">
+                <label>Message details*</label>
+                <textarea rows="1" name="message" required></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="submit-btn-clean">Book Appointment ↗</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Bottom Info Row -->
+      <div class="contact-bottom-row">
+        <div class="bottom-info-item">
+          <span>Visit us</span>
+          <p>123 Dental Ave, Cityville, ST</p>
+        </div>
+        <div class="bottom-info-item">
+          <span>Email us</span>
+          <p>info@premierdental.com</p>
+        </div>
+        <div class="bottom-info-item">
+          <span>Call us</span>
+          <p>(555) 123-4567</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="cta-box">
+      <h2>Thinking About Cosmetic Work?</h2>
+      <p>Let us help you design your perfect smile.</p>
+      <button>Book Appointment</button>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-column">
+        <div class="footer-logo">PREMIER</div>
+        <p class="footer-tagline">Your Ideal Smile, Our Priority.</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>About Us</h4>
+        <p>We provide comprehensive dental care with a focus on patient comfort and satisfaction. Our team is dedicated
+          to your oral health journey.</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="#">General Dentistry</a></li>
+          <li><a href="#">Cosmetic Dentistry</a></li>
+          <li><a href="#">Dental Implants</a></li>
+          <li><a href="#">Laser Dentistry</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Contact</h4>
+        <p>123 Dental Ave, Cityville, ST 12345</p>
+        <p>Phone: (555) 123-4567</p>
+        <p>Email: info@premierdental.com</p>
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1422937950147!2d-73.9873196845941!3d40.75889497932681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1622222222222!5m2!1sen!2sus"
+            width="100%" height="150" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Premier Dental. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Site Map</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
